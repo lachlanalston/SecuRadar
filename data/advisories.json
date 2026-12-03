@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-02T12:53:45Z",
+  "last_updated": "2026-12-03T15:38:42Z",
   "advisories": [
+    {
+      "id": "116e1de2",
+      "source": "ASD",
+      "title": "Recent experiences of AI-enabled offensive security tools",
+      "link": "https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools",
+      "date": "2026-12-03",
+      "summary": "Understand how AI-enabled offensive security tools are accelerating cyber intrusions and learn practical actions to strengthen your organisation's defences.",
+      "severity": "Medium",
+      "vendor": "N/A",
+      "cve": "N/A"
+    },
     {
       "id": "f097b1b3",
       "source": "CISA KEV",
@@ -1568,17 +1579,6 @@
       "severity": "Low",
       "vendor": "Google — Chromium V8",
       "cve": "CVE-2026-85046"
-    },
-    {
-      "id": "331727de",
-      "source": "ASD",
-      "title": "Active exploitation of a software development platform within Australia",
-      "link": "https://www.cyber.gov.au/node/1215",
-      "date": "2026-09-02",
-      "summary": "Alert on actively exploited vulnerabilities affecting TeamCity On-Premise servers. Assess exposure and apply vendor mitigations for CVE 2026 63077 (Critical, 9.8).",
-      "severity": "Critical",
-      "vendor": "N/A",
-      "cve": "N/A"
     },
     {
       "id": "f1d0f0ca",
@@ -14253,23 +14253,23 @@
       "cve": "CVE-2022-22947"
     },
     {
-      "id": "47dc9670",
-      "source": "NCSC UK",
-      "title": "Organisational use of Enterprise Connected Devices",
-      "link": "https://www.ncsc.gov.uk/report/organisational-use-of-enterprise-connected-devices",
-      "date": "2022-05-10",
-      "summary": "Assessing the cyber security threat to UK organisations using Enterprise Connected Devices.",
-      "severity": "Medium",
-      "vendor": "N/A",
-      "cve": "N/A"
-    },
-    {
       "id": "55d2b8f7",
       "source": "NCSC UK",
       "title": "ACD - The Fifth Year",
       "link": "https://www.ncsc.gov.uk/report/acd-the-fifth-year",
       "date": "2022-05-10",
       "summary": "Key findings from the 5th year of the Active Cyber Defence (ACD) programme.",
+      "severity": "Medium",
+      "vendor": "N/A",
+      "cve": "N/A"
+    },
+    {
+      "id": "47dc9670",
+      "source": "NCSC UK",
+      "title": "Organisational use of Enterprise Connected Devices",
+      "link": "https://www.ncsc.gov.uk/report/organisational-use-of-enterprise-connected-devices",
+      "date": "2022-05-10",
+      "summary": "Assessing the cyber security threat to UK organisations using Enterprise Connected Devices.",
       "severity": "Medium",
       "vendor": "N/A",
       "cve": "N/A"
