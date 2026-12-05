@@ -1,6 +1,42 @@
 {
-  "last_updated": "2026-12-04T17:44:41Z",
+  "last_updated": "2026-12-05T00:40:50Z",
   "advisories": [
+    {
+      "id": "45a2ae73",
+      "source": "CISA KEV",
+      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-04",
+      "due_date": "2026-12-07",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensic…",
+      "severity": "Low",
+      "vendor": "Microsoft — Azure API Management (APIM)",
+      "cve": "CVE-2026-139934"
+    },
+    {
+      "id": "bde918b9",
+      "source": "CISA KEV",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-04",
+      "due_date": "2026-12-07",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensic…",
+      "severity": "Critical",
+      "vendor": "Ping Identity — PingIDM",
+      "cve": "CVE-2026-80325"
+    },
+    {
+      "id": "d1fcd7c8",
+      "source": "CISA KEV",
+      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-04",
+      "due_date": "2026-12-07",
+      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “For…",
+      "severity": "Low",
+      "vendor": "Ping Identity — PingIDM",
+      "cve": "CVE-2026-80326"
+    },
     {
       "id": "116e1de2",
       "source": "ASD",
