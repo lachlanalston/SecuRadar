@@ -1,6 +1,18 @@
 {
-  "last_updated": "2026-12-07T15:58:20Z",
+  "last_updated": "2026-12-08T04:55:13Z",
   "advisories": [
+    {
+      "id": "988cc206",
+      "source": "CISA KEV",
+      "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-07",
+      "due_date": "2026-12-10",
+      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates …",
+      "severity": "Low",
+      "vendor": "Microsoft — Exchange Server",
+      "cve": "CVE-2026-145693"
+    },
     {
       "id": "45a2ae73",
       "source": "CISA KEV",
