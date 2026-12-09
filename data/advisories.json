@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T16:15:34Z",
+  "last_updated": "2026-12-09T01:59:58Z",
   "advisories": [
     {
       "id": "988cc206",
@@ -1548,17 +1548,6 @@
       "cve": "CVE-2026-20079"
     },
     {
-      "id": "67916f51",
-      "source": "ASD",
-      "title": "Critical vulnerabilities in Citrix NetScaler Application Delivery Controller (ADC) and Citrix NetScaler Gateway products",
-      "link": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-citrix-netscaler-application-delivery-controller-adc-and-citrix-netscaler-gateway-products",
-      "date": "2026-09-08",
-      "summary": "Alert on critical vulnerabilities affecting Citrix NetScaler ADC and Gateway products. Assess exposure and update all affected products.",
-      "severity": "Critical",
-      "vendor": "Critical",
-      "cve": "N/A"
-    },
-    {
       "id": "8fd8a138",
       "source": "ASD",
       "title": "Digital camouflage: crypters make malware undetectable",
@@ -2020,7 +2009,7 @@
       "date": "2026-08-11",
       "due_date": "2026-08-14",
       "summary": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored credentials for the connected databases, read any data accessible through those connections, and export data. Required action: Apply mitigations in accordance with vendor instructions, ensuring complia…",
-      "severity": "Low",
+      "severity": "Critical",
       "vendor": "Metabase — Metabase",
       "cve": "CVE-2026-72898"
     },
