@@ -1,6 +1,100 @@
 {
-  "last_updated": "2026-12-09T14:39:35Z",
+  "last_updated": "2026-12-10T05:30:53Z",
   "advisories": [
+    {
+      "id": "b95805ea",
+      "source": "ASD",
+      "title": "Australian businesses targeted with fake IT support calls",
+      "link": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+      "date": "2026-12-10",
+      "summary": "Alert on malicious cyber actors impersonating IT support through Microsoft Teams to gain remote access and steal organisational data in under 10 minutes.",
+      "severity": "Medium",
+      "vendor": "N/A",
+      "cve": "N/A"
+    },
+    {
+      "id": "92ae17aa",
+      "source": "ASD",
+      "title": "Critical vulnerability in Microsoft .NET Framework",
+      "link": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework",
+      "date": "2026-12-10",
+      "summary": "Critical vulnerability in Microsoft’s .NET Framework (CVE-2026-142748) that could allow remote code execution on vulnerable web services.",
+      "severity": "Critical",
+      "vendor": "Critical",
+      "cve": "CVE-2026-142748"
+    },
+    {
+      "id": "96bddce0",
+      "source": "CISA KEV",
+      "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-09",
+      "due_date": "2026-12-23",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA…",
+      "severity": "Low",
+      "vendor": "Meta Platforms — WhatsApp",
+      "cve": "CVE-2026-23871"
+    },
+    {
+      "id": "d6b6eb2e",
+      "source": "CISA KEV",
+      "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-09",
+      "due_date": "2026-12-12",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizi…",
+      "severity": "Low",
+      "vendor": "Linux — Kernel",
+      "cve": "CVE-2026-52910"
+    },
+    {
+      "id": "8620796c",
+      "source": "CISA KEV",
+      "title": "Microsoft .NET Framework Code Injection Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-09",
+      "due_date": "2026-12-12",
+      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in N…",
+      "severity": "Low",
+      "vendor": "Microsoft — .NET Framework",
+      "cve": "CVE-2026-142748"
+    },
+    {
+      "id": "2b7ccf73",
+      "source": "CISA KEV",
+      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-09",
+      "due_date": "2026-12-12",
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing …",
+      "severity": "Low",
+      "vendor": "F5 — BIG-IP APM",
+      "cve": "CVE-2026-145717"
+    },
+    {
+      "id": "d3689fe8",
+      "source": "CISA KEV",
+      "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-09",
+      "due_date": "2026-12-23",
+      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see…",
+      "severity": "High",
+      "vendor": "F5 — AI Guardrails and Red Team",
+      "cve": "CVE-2026-144435"
+    },
+    {
+      "id": "4382793d",
+      "source": "CISA KEV",
+      "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-09",
+      "due_date": "2026-12-12",
+      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CI…",
+      "severity": "Low",
+      "vendor": "Cisco — Secure Email Gateway",
+      "cve": "CVE-2026-131530"
+    },
     {
       "id": "988cc206",
       "source": "CISA KEV",
@@ -14302,23 +14396,23 @@
       "cve": "CVE-2022-22947"
     },
     {
-      "id": "47dc9670",
-      "source": "NCSC UK",
-      "title": "Organisational use of Enterprise Connected Devices",
-      "link": "https://www.ncsc.gov.uk/report/organisational-use-of-enterprise-connected-devices",
-      "date": "2022-05-10",
-      "summary": "Assessing the cyber security threat to UK organisations using Enterprise Connected Devices.",
-      "severity": "Medium",
-      "vendor": "N/A",
-      "cve": "N/A"
-    },
-    {
       "id": "55d2b8f7",
       "source": "NCSC UK",
       "title": "ACD - The Fifth Year",
       "link": "https://www.ncsc.gov.uk/report/acd-the-fifth-year",
       "date": "2022-05-10",
       "summary": "Key findings from the 5th year of the Active Cyber Defence (ACD) programme.",
+      "severity": "Medium",
+      "vendor": "N/A",
+      "cve": "N/A"
+    },
+    {
+      "id": "47dc9670",
+      "source": "NCSC UK",
+      "title": "Organisational use of Enterprise Connected Devices",
+      "link": "https://www.ncsc.gov.uk/report/organisational-use-of-enterprise-connected-devices",
+      "date": "2022-05-10",
+      "summary": "Assessing the cyber security threat to UK organisations using Enterprise Connected Devices.",
       "severity": "Medium",
       "vendor": "N/A",
       "cve": "N/A"
