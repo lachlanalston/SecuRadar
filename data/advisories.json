@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-10T22:01:24Z",
+  "last_updated": "2026-12-11T11:40:50Z",
   "advisories": [
     {
-      "id": "b95805ea",
+      "id": "64bdb2b4",
       "source": "ASD",
-      "title": "Australian businesses targeted with fake IT support calls",
-      "link": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
-      "date": "2026-12-10",
-      "summary": "Alert on malicious cyber actors impersonating IT support through Microsoft Teams to gain remote access and steal organisational data in under 10 minutes.",
-      "severity": "Medium",
-      "vendor": "N/A",
+      "title": "Further critical vulnerabilities in Microsoft web applications",
+      "link": "https://www.cyber.gov.au/alert/further-critical-vulnerabilities-in-microsoft-web-applications",
+      "date": "2026-12-11",
+      "summary": "ASD’s ACSC is aware of&nbsp;two additional vulnerabilities impacting Microsoft web applications and recommends urgent action.",
+      "severity": "Critical",
+      "vendor": "Further Critical",
       "cve": "N/A"
     },
     {
@@ -22,6 +22,17 @@
       "severity": "Critical",
       "vendor": "Critical",
       "cve": "CVE-2026-142748"
+    },
+    {
+      "id": "b95805ea",
+      "source": "ASD",
+      "title": "Australian businesses targeted with fake IT support calls",
+      "link": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+      "date": "2026-12-10",
+      "summary": "Alert on malicious cyber actors impersonating IT support through Microsoft Teams to gain remote access and steal organisational data in under 10 minutes.",
+      "severity": "Medium",
+      "vendor": "N/A",
+      "cve": "N/A"
     },
     {
       "id": "adcb941d",
@@ -1696,17 +1707,6 @@
       "link": "https://www.cyber.gov.au/advisory/digital-camouflage-crypters-make-malware-undetectable",
       "date": "2026-09-08",
       "summary": "Cybercriminals are increasingly using crypters to disguise malware and make it harder for antivirus software to detect.",
-      "severity": "Medium",
-      "vendor": "N/A",
-      "cve": "N/A"
-    },
-    {
-      "id": "d77a94f4",
-      "source": "ASD",
-      "title": "Russian state-supported cyber actors conduct phishing campaign targeting users of Zimbra Collaboration Suite",
-      "link": "https://www.cyber.gov.au/advisory/russian-state-supported-cyber-actors-conduct-phishing-campaign-targeting-users-of-zimbra-collaboration-suite",
-      "date": "2026-09-08",
-      "summary": "Protect your organisation from phishing attacks by Russian state-sponsored cyber actors targeting Zimbra Collaboration Suite users.",
       "severity": "Medium",
       "vendor": "N/A",
       "cve": "N/A"
