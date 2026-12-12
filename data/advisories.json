@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T11:40:50Z",
+  "last_updated": "2026-12-12T05:15:32Z",
   "advisories": [
     {
       "id": "64bdb2b4",
@@ -11,6 +11,18 @@
       "severity": "Critical",
       "vendor": "Further Critical",
       "cve": "N/A"
+    },
+    {
+      "id": "1b6b99fe",
+      "source": "CISA KEV",
+      "title": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-11",
+      "due_date": "2026-12-14",
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicab…",
+      "severity": "Low",
+      "vendor": "Vite — Vite",
+      "cve": "CVE-2026-140097"
     },
     {
       "id": "92ae17aa",
