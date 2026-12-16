@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-12-15T12:54:55Z",
+  "last_updated": "2026-12-16T06:20:31Z",
   "advisories": [
+    {
+      "id": "ca649818",
+      "source": "CISA KEV",
+      "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-15",
+      "due_date": "2026-12-18",
+      "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on…",
+      "severity": "Low",
+      "vendor": "ONLYOFFICE — Workspace",
+      "cve": "CVE-2026-142119"
+    },
+    {
+      "id": "81286294",
+      "source": "CISA KEV",
+      "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-15",
+      "due_date": "2026-12-18",
+      "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 P…",
+      "severity": "Low",
+      "vendor": "Broadcom — VMware vCenter Server",
+      "cve": "CVE-2026-123903"
+    },
     {
       "id": "64bdb2b4",
       "source": "ASD",
@@ -5553,8 +5577,8 @@
       "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "date": "2025-07-22",
       "due_date": "2025-08-12",
-      "summary": "CrushFTP contains an unprotected alternate channel vulnerability. When the DMZ proxy feature is not used, mishandles AS2 validation and consequently allows remote attackers to obtain admin access via HTTPS. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
-      "severity": "Low",
+      "summary": "CrushFTP contains an unprotected alternate channel vulnerability. When the DMZ proxy feature is not used, mishandles AS2 validation and consequently allows remote attackers to obtain admin access via HTTPS. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable. Known ransomware campaign use.",
+      "severity": "Critical",
       "vendor": "CrushFTP — CrushFTP",
       "cve": "CVE-2025-54309"
     },
@@ -10936,7 +10960,7 @@
       "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "date": "2023-06-23",
       "due_date": "2023-07-14",
-      "summary": "VMware Tools contains an authentication bypass vulnerability in the vgauth module. A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine. An attacker must have root access over ESXi to exploit this vulnerability. Required action: Apply updates per vendor instructions.",
+      "summary": "VMware Tools contains an authentication bypass vulnerability in the vgauth module. A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine. An attacker must have root access over ESXi to exploit this vulnerability. Required action: Apply updates per vendor instructions. Known ransomware campaign use.",
       "severity": "Critical",
       "vendor": "VMware — Tools",
       "cve": "CVE-2023-20867"
