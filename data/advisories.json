@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-16T23:30:52Z",
+  "last_updated": "2026-12-17T04:52:42Z",
   "advisories": [
+    {
+      "id": "b21fe53e",
+      "source": "ASD",
+      "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
+      "link": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
+      "date": "2026-12-17",
+      "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
+      "severity": "Critical",
+      "vendor": "Multiple",
+      "cve": "N/A"
+    },
     {
       "id": "6cd3b7f8",
       "source": "CISA KEV",
