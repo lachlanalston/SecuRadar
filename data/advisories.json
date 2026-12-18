@@ -1,6 +1,126 @@
 {
-  "last_updated": "2026-12-18T18:16:20Z",
+  "last_updated": "2026-12-18T22:17:26Z",
   "advisories": [
+    {
+      "id": "8ed728ab",
+      "source": "CISA KEV",
+      "title": "Acronis Backup Improper Authorization Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18",
+      "due_date": "2027-01-01",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the prod…",
+      "severity": "Low",
+      "vendor": "Acronis — Acronis Backup",
+      "cve": "CVE-2026-152070"
+    },
+    {
+      "id": "d5e5f241",
+      "source": "CISA KEV",
+      "title": "Acronis Backup OS Command Injection Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18",
+      "due_date": "2027-01-01",
+      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailab…",
+      "severity": "Low",
+      "vendor": "Acronis — Acronis Backup",
+      "cve": "CVE-2026-152079"
+    },
+    {
+      "id": "d1a4bcd4",
+      "source": "CISA KEV",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18",
+      "due_date": "2026-12-21",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BO…",
+      "severity": "Low",
+      "vendor": "Mitel — MiCollab",
+      "cve": "CVE-2026-146888"
+    },
+    {
+      "id": "44b739bd",
+      "source": "CISA KEV",
+      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18",
+      "due_date": "2026-12-21",
+      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata. Required action: Apply mitigations in accor…",
+      "severity": "Critical",
+      "vendor": "Mitel — MiCollab",
+      "cve": "CVE-2026-146879"
+    },
+    {
+      "id": "400089aa",
+      "source": "CISA KEV",
+      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18",
+      "due_date": "2026-12-21",
+      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modificati…",
+      "severity": "Low",
+      "vendor": "Mitel — MiCollab and MiVoice",
+      "cve": "CVE-2026-146868"
+    },
+    {
+      "id": "a508ebb8",
+      "source": "CISA KEV",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18",
+      "due_date": "2026-12-21",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system. Required action: Apply mitigations in acc…",
+      "severity": "Critical",
+      "vendor": "Mitel — MiCollab",
+      "cve": "CVE-2026-146859"
+    },
+    {
+      "id": "5d496bb0",
+      "source": "CISA KEV",
+      "title": "Mitel MiCollab SQL Injection Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18",
+      "due_date": "2026-12-21",
+      "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system. Required action: Apply mitigations in accordance with …",
+      "severity": "Low",
+      "vendor": "Mitel — MiCollab",
+      "cve": "CVE-2026-146857"
+    },
+    {
+      "id": "0911d505",
+      "source": "CISA KEV",
+      "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18",
+      "due_date": "2026-12-21",
+      "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Tr…",
+      "severity": "Low",
+      "vendor": "Mitel — MiCollab",
+      "cve": "CVE-2026-155117"
+    },
+    {
+      "id": "4e3bf15d",
+      "source": "CISA KEV",
+      "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18",
+      "due_date": "2026-12-21",
+      "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and di…",
+      "severity": "Critical",
+      "vendor": "Mitel — MiCollab",
+      "cve": "CVE-2026-155111"
+    },
+    {
+      "id": "cb0cf9e3",
+      "source": "CISA KEV",
+      "title": "Mitel MiCollab OS Command Injection Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-18",
+      "due_date": "2026-12-21",
+      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system. Required action: Apply mitigations in accordance with vendor instructions,…",
+      "severity": "Critical",
+      "vendor": "Mitel — MiCollab",
+      "cve": "CVE-2026-155112"
+    },
     {
       "id": "b21fe53e",
       "source": "ASD",
@@ -524,30 +644,6 @@
       "severity": "Low",
       "vendor": "Microsoft — Azure API Management (APIM)",
       "cve": "CVE-2026-139934"
-    },
-    {
-      "id": "bde918b9",
-      "source": "CISA KEV",
-      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-04",
-      "due_date": "2026-12-07",
-      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensic…",
-      "severity": "Critical",
-      "vendor": "Ping Identity — PingIDM",
-      "cve": "CVE-2026-80325"
-    },
-    {
-      "id": "d1fcd7c8",
-      "source": "CISA KEV",
-      "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-04",
-      "due_date": "2026-12-07",
-      "summary": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “For…",
-      "severity": "Low",
-      "vendor": "Ping Identity — PingIDM",
-      "cve": "CVE-2026-80326"
     },
     {
       "id": "116e1de2",
