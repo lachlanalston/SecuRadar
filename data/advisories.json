@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-12-22T16:30:12Z",
+  "last_updated": "2026-12-22T21:38:41Z",
   "advisories": [
+    {
+      "id": "f805fb20",
+      "source": "CISA KEV",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-22",
+      "due_date": "2026-12-25",
+      "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” …",
+      "severity": "Low",
+      "vendor": "ServiceNow — ServiceNow AI Platform",
+      "cve": "CVE-2026-138442"
+    },
+    {
+      "id": "f539d2e3",
+      "source": "CISA KEV",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-22",
+      "due_date": "2026-12-25",
+      "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or disc…",
+      "severity": "Low",
+      "vendor": "Apple — iOS and iPadOS",
+      "cve": "CVE-2026-145459"
+    },
     {
       "id": "8ed728ab",
       "source": "CISA KEV",
