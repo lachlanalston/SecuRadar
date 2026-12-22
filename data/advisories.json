@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T19:40:39Z",
+  "last_updated": "2026-12-22T01:58:07Z",
   "advisories": [
     {
       "id": "8ed728ab",
@@ -2083,17 +2083,6 @@
       "severity": "Critical",
       "vendor": "MikroTik — RouterOS",
       "cve": "CVE-2026-67277"
-    },
-    {
-      "id": "1f9f527d",
-      "source": "ASD",
-      "title": "Active exploitation of Adobe Commerce and Magento Open Source vulnerability",
-      "link": "https://www.cyber.gov.au/alert/active-exploitation-of-adobe-commerce-and-magento-open-source-vulnerability",
-      "date": "2026-09-09",
-      "summary": "Alert on active exploitation of a critical vulnerability in Adobe Commerce and Magento Open Source.",
-      "severity": "Critical",
-      "vendor": "N/A",
-      "cve": "N/A"
     },
     {
       "id": "357bf85f",
