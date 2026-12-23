@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T16:19:42Z",
+  "last_updated": "2026-12-23T21:26:36Z",
   "advisories": [
     {
       "id": "4e3d8718",
@@ -11,6 +11,54 @@
       "severity": "Medium",
       "vendor": "N/A",
       "cve": "N/A"
+    },
+    {
+      "id": "5f27c358",
+      "source": "CISA KEV",
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-23",
+      "due_date": "2026-12-26",
+      "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applic…",
+      "severity": "High",
+      "vendor": "Quantum — CatDV",
+      "cve": "CVE-2026-156442"
+    },
+    {
+      "id": "7133cf4d",
+      "source": "CISA KEV",
+      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-23",
+      "due_date": "2026-12-26",
+      "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements…",
+      "severity": "Critical",
+      "vendor": "Quantum — CatDV",
+      "cve": "CVE-2026-156441"
+    },
+    {
+      "id": "3f12c94b",
+      "source": "CISA KEV",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-23",
+      "due_date": "2026-12-26",
+      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04…",
+      "severity": "Low",
+      "vendor": "Six Apart — Movable Type",
+      "cve": "CVE-2026-125615"
+    },
+    {
+      "id": "9df87cde",
+      "source": "CISA KEV",
+      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-23",
+      "due_date": "2026-12-26",
+      "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services o…",
+      "severity": "Low",
+      "vendor": "Six Apart — Movable Type",
+      "cve": "CVE-2026-144980"
     },
     {
       "id": "f805fb20",
