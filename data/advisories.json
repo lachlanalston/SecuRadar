@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-23T01:58:21Z",
+  "last_updated": "2026-12-23T08:38:39Z",
   "advisories": [
+    {
+      "id": "4e3d8718",
+      "source": "ASD",
+      "title": "Scammers impersonating the ASD's ACSC",
+      "link": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
+      "date": "2026-12-23",
+      "summary": "Alert on phishing emails and calls impersonating ASD’s ACSC. Stay vigilant and do not open suspicious links or attachments, or give away personal information.",
+      "severity": "Medium",
+      "vendor": "N/A",
+      "cve": "N/A"
+    },
     {
       "id": "f805fb20",
       "source": "CISA KEV",
@@ -1871,17 +1882,6 @@
       "cve": "CVE-2026-71362"
     },
     {
-      "id": "27908a3e",
-      "source": "ASD",
-      "title": "North Korean \"WaterPlum,\" commonly referred to as “Contagious Interview,” cyber actor group targeting IT professionals",
-      "link": "https://www.cyber.gov.au/advisory/north-korean-waterplum-commonly-referred-to-as-contagious-interview-cyber-actor-group-targeting-it-professionals",
-      "date": "2026-09-22",
-      "summary": "A joint cyber security advisory on North Korean threat actors targeting IT professionals through fake jobs, malware and cryptocurrency theft.",
-      "severity": "Medium",
-      "vendor": "N/A",
-      "cve": "N/A"
-    },
-    {
       "id": "6c41b627",
       "source": "CISA KEV",
       "title": "Arista VeloCloud Orchestrator Improper Input Validation Vulnerability",
@@ -2155,17 +2155,6 @@
       "severity": "Low",
       "vendor": "Cisco — Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management",
       "cve": "CVE-2026-20079"
-    },
-    {
-      "id": "8fd8a138",
-      "source": "ASD",
-      "title": "Digital camouflage: crypters make malware undetectable",
-      "link": "https://www.cyber.gov.au/advisory/digital-camouflage-crypters-make-malware-undetectable",
-      "date": "2026-09-08",
-      "summary": "Cybercriminals are increasingly using crypters to disguise malware and make it harder for antivirus software to detect.",
-      "severity": "Medium",
-      "vendor": "N/A",
-      "cve": "N/A"
     },
     {
       "id": "7337ee11",
