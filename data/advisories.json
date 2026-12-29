@@ -1,6 +1,54 @@
 {
-  "last_updated": "2026-12-29T10:29:50Z",
+  "last_updated": "2026-12-29T18:15:25Z",
   "advisories": [
+    {
+      "id": "90acf489",
+      "source": "CISA KEV",
+      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-29",
+      "due_date": "2027-01-01",
+      "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and…",
+      "severity": "Low",
+      "vendor": "Validator — Nu.Validator",
+      "cve": "CVE-2026-161211"
+    },
+    {
+      "id": "a0f8489d",
+      "source": "CISA KEV",
+      "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-29",
+      "due_date": "2027-01-01",
+      "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution. Required action: Apply mitigations in accordance with vendo…",
+      "severity": "Critical",
+      "vendor": "pluginsGLPI — GenericObject",
+      "cve": "CVE-2026-52728"
+    },
+    {
+      "id": "8920b0eb",
+      "source": "CISA KEV",
+      "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-29",
+      "due_date": "2027-01-01",
+      "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-0…",
+      "severity": "Low",
+      "vendor": "GLPI Project / Teclib — GLPI",
+      "cve": "CVE-2020-15175"
+    },
+    {
+      "id": "67274c31",
+      "source": "CISA KEV",
+      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-29",
+      "due_date": "2027-01-01",
+      "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision. Required action: Apply mitigations in accordance with vendor instructions…",
+      "severity": "Low",
+      "vendor": "CAREL — boss Supervisors",
+      "cve": "CVE-2026-149358"
+    },
     {
       "id": "e976f7bf",
       "source": "CISA KEV",
@@ -14973,23 +15021,23 @@
       "cve": "CVE-2022-22947"
     },
     {
-      "id": "47dc9670",
-      "source": "NCSC UK",
-      "title": "Organisational use of Enterprise Connected Devices",
-      "link": "https://www.ncsc.gov.uk/report/organisational-use-of-enterprise-connected-devices",
-      "date": "2022-05-10",
-      "summary": "Assessing the cyber security threat to UK organisations using Enterprise Connected Devices.",
-      "severity": "Medium",
-      "vendor": "N/A",
-      "cve": "N/A"
-    },
-    {
       "id": "55d2b8f7",
       "source": "NCSC UK",
       "title": "ACD - The Fifth Year",
       "link": "https://www.ncsc.gov.uk/report/acd-the-fifth-year",
       "date": "2022-05-10",
       "summary": "Key findings from the 5th year of the Active Cyber Defence (ACD) programme.",
+      "severity": "Medium",
+      "vendor": "N/A",
+      "cve": "N/A"
+    },
+    {
+      "id": "47dc9670",
+      "source": "NCSC UK",
+      "title": "Organisational use of Enterprise Connected Devices",
+      "link": "https://www.ncsc.gov.uk/report/organisational-use-of-enterprise-connected-devices",
+      "date": "2022-05-10",
+      "summary": "Assessing the cyber security threat to UK organisations using Enterprise Connected Devices.",
       "severity": "Medium",
       "vendor": "N/A",
       "cve": "N/A"
