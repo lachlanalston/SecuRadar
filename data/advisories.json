@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T05:14:21Z",
+  "last_updated": "2026-12-30T13:02:08Z",
   "advisories": [
     {
       "id": "90acf489",
@@ -1977,17 +1977,6 @@
       "severity": "Critical",
       "vendor": "WordPress — Core",
       "cve": "CVE-2026-87902"
-    },
-    {
-      "id": "cbf463e3",
-      "source": "ASD",
-      "title": "Risks of AI misalignment to Australian organisations",
-      "link": "https://www.cyber.gov.au/alert/risks-of-ai-misalignment-to-australian-organisations",
-      "date": "2026-09-24",
-      "summary": "Alert on the risks of AI misalignment to Australian organisations, with mitigation advice and guidance on secure AI practices for organisations.",
-      "severity": "Medium",
-      "vendor": "N/A",
-      "cve": "N/A"
     },
     {
       "id": "b10925c5",
