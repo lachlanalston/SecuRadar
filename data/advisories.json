@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-30T13:02:08Z",
+  "last_updated": "2026-12-30T20:22:20Z",
   "advisories": [
+    {
+      "id": "a3692351",
+      "source": "CISA KEV",
+      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-30",
+      "due_date": "2027-01-02",
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance …",
+      "severity": "Low",
+      "vendor": "Trellix — Trellix HX Console",
+      "cve": "CVE-2026-107105"
+    },
+    {
+      "id": "c39f994f",
+      "source": "CISA KEV",
+      "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-30",
+      "due_date": "2027-01-02",
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD …",
+      "severity": "Low",
+      "vendor": "Broadcom — VMware vCenter",
+      "cve": "CVE-2026-149566"
+    },
+    {
+      "id": "5bf997a6",
+      "source": "CISA KEV",
+      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-30",
+      "due_date": "2027-01-02",
+      "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Base…",
+      "severity": "Low",
+      "vendor": "Trellix — Trellix HX Console",
+      "cve": "CVE-2026-13403"
+    },
+    {
+      "id": "3e6689b4",
+      "source": "CISA KEV",
+      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-30",
+      "due_date": "2027-01-02",
+      "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see UR…",
+      "severity": "Low",
+      "vendor": "Trellix — Trellix HX Console",
+      "cve": "CVE-2026-107101"
+    },
+    {
+      "id": "5f1b2f04",
+      "source": "CISA KEV",
+      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-30",
+      "due_date": "2027-01-02",
+      "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow…",
+      "severity": "Low",
+      "vendor": "PaperCut — PaperCut NG/MF",
+      "cve": "CVE-2026-94182"
+    },
+    {
+      "id": "d5e8cfc5",
+      "source": "CISA KEV",
+      "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-30",
+      "due_date": "2027-01-13",
+      "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidanc…",
+      "severity": "Low",
+      "vendor": "PaperCut — PaperCut NG/MF",
+      "cve": "CVE-2026-160616"
+    },
+    {
+      "id": "499b049b",
+      "source": "CISA KEV",
+      "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-30",
+      "due_date": "2027-01-13",
+      "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for …",
+      "severity": "Low",
+      "vendor": "PaperCut — NG/MF",
+      "cve": "CVE-2026-160618"
+    },
+    {
+      "id": "1cac7981",
+      "source": "CISA KEV",
+      "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "link": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-30",
+      "due_date": "2027-01-02",
+      "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidanc…",
+      "severity": "Low",
+      "vendor": "PaperCut — MF",
+      "cve": "CVE-2026-160619"
+    },
     {
       "id": "90acf489",
       "source": "CISA KEV",
@@ -15010,23 +15106,23 @@
       "cve": "CVE-2022-22947"
     },
     {
-      "id": "55d2b8f7",
-      "source": "NCSC UK",
-      "title": "ACD - The Fifth Year",
-      "link": "https://www.ncsc.gov.uk/report/acd-the-fifth-year",
-      "date": "2022-05-10",
-      "summary": "Key findings from the 5th year of the Active Cyber Defence (ACD) programme.",
-      "severity": "Medium",
-      "vendor": "N/A",
-      "cve": "N/A"
-    },
-    {
       "id": "47dc9670",
       "source": "NCSC UK",
       "title": "Organisational use of Enterprise Connected Devices",
       "link": "https://www.ncsc.gov.uk/report/organisational-use-of-enterprise-connected-devices",
       "date": "2022-05-10",
       "summary": "Assessing the cyber security threat to UK organisations using Enterprise Connected Devices.",
+      "severity": "Medium",
+      "vendor": "N/A",
+      "cve": "N/A"
+    },
+    {
+      "id": "55d2b8f7",
+      "source": "NCSC UK",
+      "title": "ACD - The Fifth Year",
+      "link": "https://www.ncsc.gov.uk/report/acd-the-fifth-year",
+      "date": "2022-05-10",
+      "summary": "Key findings from the 5th year of the Active Cyber Defence (ACD) programme.",
       "severity": "Medium",
       "vendor": "N/A",
       "cve": "N/A"
